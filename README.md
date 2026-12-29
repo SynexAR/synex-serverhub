@@ -1,6 +1,6 @@
 # synex-serverhub
 
-ServerHub: modular server application framework for Synex Server. The core provides the text interface and module management; each application is a separate module package with its `module.yaml` and install, uninstall and optional pre-install scripts.
+ServerHub: modular server application framework for Synex, available on both Server and desktop editions. The core provides the text interface and module management; each application is a separate module package with its `module.yaml` and install, uninstall and optional pre-install scripts.
 
 | Package | Version |
 |---|---|
