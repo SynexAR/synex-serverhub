@@ -1,0 +1,9 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_fixperms:
+	dh_fixperms
+	chmod 755 debian/synex-serverhub-modules-mattermost/usr/share/serverhub/modules/mattermost/install.sh
+	chmod 755 debian/synex-serverhub-modules-mattermost/usr/share/serverhub/modules/mattermost/uninstall.sh

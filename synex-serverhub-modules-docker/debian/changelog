@@ -1,0 +1,11 @@
+synex-serverhub-modules-docker (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * Docker CE latest version automated installation
+  * Official Docker repository configured
+  * Docker Compose plugin included
+  * Docker Buildx plugin included
+  * Automatic user addition to docker group
+  * Conflicting packages removed automatically
+
+ -- Synex Team <root@synex.ar>  Tue, 07 Oct 2025 17:30:00 -0300

@@ -1,0 +1,45 @@
+id: nginx-proxy-manager
+name: Nginx Proxy Manager
+version: "2.11.3"
+
+category:
+  id: webserver
+  name_en: Web Servers
+  name_es: Servidores Web
+  description_en: Web server and reverse proxy solutions
+  description_es: Servidores web y proxies inversos
+
+description_en: "Web-based GUI for managing Nginx reverse proxy with automatic SSL certificates"
+description_es: "Interfaz web para gestionar proxy inverso Nginx con certificados SSL automáticos"
+
+# Dependencies
+dependencies:
+  modules:
+    - docker
+  system:
+    - curl
+
+# Requirements
+requirements:
+  min_ram: "512MB"
+  min_disk: "2GB"
+  required_ports:
+    - 80
+    - 81
+    - 443
+
+# Installation scripts
+install_script: "install.sh"
+uninstall_script: "uninstall.sh"
+
+# Post-install information
+post_install_info:
+  credentials_file: "/root/.nginx-proxy-manager_credentials"
+  message: "Access admin panel at http://YOUR_IP:81\n\nDefault credentials (CHANGE IMMEDIATELY):\nEmail: admin@example.com\nPassword: changeme"
+
+# Access information (legacy support)
+access_info:
+  url: "http://YOUR_IP:81"
+  default_user: "admin@example.com"
+  default_password: "changeme"
+  config_file: "/opt/nginx-proxy-manager/docker-compose.yml"

@@ -1,0 +1,9 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_fixperms:
+	dh_fixperms
+	chmod 755 debian/synex-serverhub-modules-keycloak/usr/share/serverhub/modules/keycloak/install.sh
+	chmod 755 debian/synex-serverhub-modules-keycloak/usr/share/serverhub/modules/keycloak/uninstall.sh

@@ -1,0 +1,87 @@
+# Spanish translations
+app_title: "Synex ServerHub"
+
+main_menu:
+  title: "Menú Principal"
+  install: "Instalar nuevo módulo"
+  list: "Listar módulos instalados"
+  remove: "Desinstalar módulo"
+  update: "Actualizar módulos"
+  settings: "Configuración"
+  exit: "Salir"
+
+categories:
+  title: "Seleccione una categoría"
+  no_modules: "No hay módulos disponibles en esta categoría"
+
+modules:
+  title: "Seleccione un módulo"
+  no_modules: "No hay módulos disponibles"
+  loading: "Cargando módulos..."
+
+install:
+  title: "Instalar Módulo"
+  confirm: "¿Instalar {module}?"
+  confirm_message: "Esto instalará {module} y todas sus dependencias."
+  validating: "Validando requisitos del sistema..."
+  installing: "Instalando {module}..."
+  progress: "Instalando: {step}"
+  success: "¡{module} instalado exitosamente!"
+  failed: "La instalación falló"
+  error_log: "Log de errores guardado en: {logfile}"
+  view_log: "Ver log de instalación"
+  reinstall_title: "¿Reinstalar {module}?"
+  reinstall_message: "{module} ya está instalado.\n\n¿Desea reinstalarlo? Sus datos y configuración se conservarán."
+
+uninstall:
+  title: "Desinstalar Módulo"
+  confirm: "¿Desinstalar {module}?"
+  confirm_message: "Esto eliminará {module} de su sistema."
+  keep_data: "¿Mantener datos de usuario y configuración?"
+  uninstalling: "Desinstalando {module}..."
+  running_script: "Ejecutando script de desinstalación"
+  progress: "Eliminando: {step}"
+  success: "¡{module} desinstalado exitosamente!"
+  failed: "La desinstalación falló"
+
+list_installed:
+  title: "Módulos Instalados"
+  no_modules: "No hay módulos instalados"
+  module_info: "{name} - Versión {version} - Instalado: {date}"
+
+validation:
+  title: "Validación del Sistema"
+  checking: "Verificando requisitos del sistema..."
+  passed: "Todas las verificaciones pasaron"
+  failed: "La validación falló"
+  insufficient_ram: "RAM insuficiente. Requerida: {required}, Disponible: {available}"
+  insufficient_disk: "Espacio en disco insuficiente. Requerido: {required}, Disponible: {available}"
+  port_in_use: "El puerto {port} ya está en uso"
+  missing_command: "Comando requerido no encontrado: {command}"
+  conflicting_package: "Paquete en conflicto instalado: {package}"
+
+settings:
+  title: "Configuración"
+  language: "Idioma"
+  log_level: "Nivel de Log"
+  auto_update: "Auto-verificar actualizaciones"
+  save: "Guardar Configuración"
+  cancel: "Cancelar"
+
+errors:
+  root_required: "Este programa debe ejecutarse como root"
+  module_not_found: "Módulo no encontrado: {module}"
+  invalid_module: "Configuración de módulo inválida: {module}"
+  installation_failed: "La instalación falló. Ver log: {logfile}"
+  title: "Error"
+
+common:
+  yes_btn: "Sí"
+  no_btn: "No"
+  ok: "OK"
+  cancel: "Cancelar"
+  back: "Volver"
+  next: "Siguiente"
+  finish: "Finalizar"
+  main_menu: "Menú Principal"
+  confirm: "Confirmar"

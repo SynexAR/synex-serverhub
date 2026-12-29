@@ -1,0 +1,18 @@
+Source: synex-serverhub-modules-lamp
+Section: web
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://synex.ar
+
+Package: synex-serverhub-modules-lamp
+Architecture: all
+Depends: ${misc:Depends},
+         synex-serverhub-core (>= 1.0.0)
+Description: LAMP Stack module for ServerHub
+ This module provides automated installation and configuration
+ of a complete LAMP stack (Linux, Apache, MySQL, PHP).
+ .
+ Includes Apache web server, MySQL database, and PHP with
+ common extensions for web development.

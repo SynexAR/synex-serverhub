@@ -1,0 +1,12 @@
+synex-serverhub-modules-keycloak (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * Keycloak 26.7.0 deployment via Docker with PostgreSQL backend
+  * Containerized database with persistent volume
+  * Production mode with HTTP enabled for initial access
+  * Random admin and database passwords, sanitized
+  * Reinstall preserves realm, users and credentials
+  * Uninstall preserves data unless REMOVE_DATA=yes; Docker untouched
+  * Credentials file with SSO setup outline and production HTTPS steps
+
+ -- Synex Team <root@synex.ar>  Wed, 08 Jul 2026 00:00:00 -0300

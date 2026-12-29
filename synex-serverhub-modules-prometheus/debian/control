@@ -1,0 +1,22 @@
+Source: synex-serverhub-modules-prometheus
+Section: admin
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://synex.ar
+
+Package: synex-serverhub-modules-prometheus
+Architecture: all
+Depends: ${misc:Depends},
+         synex-serverhub-core (>= 1.0.0)
+Description: Prometheus monitoring stack module for ServerHub
+ This module provides automated installation and configuration
+ of Prometheus - a metrics collection and alerting toolkit with a
+ time-series database.
+ .
+ Deploys a complete monitoring stack via Docker: Prometheus for
+ metrics collection and storage, node_exporter for host metrics,
+ cAdvisor for per-container metrics, blackbox_exporter for endpoint
+ probing, and Alertmanager for alert routing. Includes ready-to-use
+ alert rules and integrates with Grafana as a data source.

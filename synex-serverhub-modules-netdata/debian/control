@@ -1,0 +1,21 @@
+Source: synex-serverhub-modules-netdata
+Section: admin
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://synex.ar
+
+Package: synex-serverhub-modules-netdata
+Architecture: all
+Depends: ${misc:Depends},
+         synex-serverhub-core (>= 1.0.0)
+Description: Netdata module for ServerHub
+ This module provides automated installation and configuration
+ of Netdata - a real-time performance and health monitoring
+ platform with per-second metrics and ML-based anomaly detection.
+ .
+ Installs the Netdata agent from the official APT repository,
+ including plugins for systemd services and journal, network
+ topology, hardware sensors and container monitoring. The local
+ dashboard runs on port 19999 with no cloud account required.

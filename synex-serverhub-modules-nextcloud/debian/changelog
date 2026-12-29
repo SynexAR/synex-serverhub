@@ -1,0 +1,27 @@
+synex-serverhub-modules-nextcloud (1.1.0) stable; urgency=medium
+
+  * Install: detect existing installation and preserve config, data and
+    database on reinstall instead of recreating
+  * Install: sanitize generated passwords (strip /+= characters)
+  * Install: generate a random admin password instead of using a default
+  * Install: preserve config/ and data/ in the app filesystem (not /tmp,
+    which is tmpfs on Debian 13) while redeploying the application code
+  * Uninstall: always remove the application code, preserving config/
+    and data/ unless REMOVE_DATA=yes
+  * Uninstall: remove (not purge) MariaDB on REMOVE_DATA=no to preserve
+    the database; purge on yes
+
+ -- Synex Team <root@synex.ar>  Sat, 11 Jul 2026 00:05:00 -0300
+
+synex-serverhub-modules-nextcloud (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * Nextcloud latest version automated installation
+  * MariaDB database setup with secure credentials
+  * Apache VirtualHost configuration
+  * Trusted domains pre-configured
+  * APCu memory caching configured for improved performance
+  * Admin account with default credentials
+  * Automatic IP detection and configuration
+
+ -- Synex Team <root@synex.ar>  Mon, 06 Oct 2025 03:30:00 -0300

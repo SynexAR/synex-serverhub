@@ -1,0 +1,4 @@
+usr/share/serverhub/modules/netdata/module.yaml usr/share/serverhub/modules/netdata/
+usr/share/serverhub/modules/netdata/pre-install.sh usr/share/serverhub/modules/netdata/
+usr/share/serverhub/modules/netdata/install.sh usr/share/serverhub/modules/netdata/
+usr/share/serverhub/modules/netdata/uninstall.sh usr/share/serverhub/modules/netdata/

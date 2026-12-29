@@ -1,0 +1,30 @@
+synex-serverhub-modules-freeipa (1.0.1) stable; urgency=medium
+
+  * Install: detect existing FreeIPA data and start the configured
+    server instead of reinstalling the realm
+  * Preserve original admin password and credentials on reinstall
+  * Skip password generation, DNS forwarder setup and credentials
+    file writing when a previous installation is detected
+  * Add firewall section and fix port declarations (protocol format,
+    including Kerberos UDP) so required ports are opened with ufw
+
+ -- Synex Team <root@synex.ar>  Wed, 08 Jul 2026 23:30:00 -0300
+
+synex-serverhub-modules-freeipa (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * FreeIPA Server automated installation via Docker
+  * Image: freeipa/freeipa-server:almalinux-10
+  * Domain: synex.test / Realm: SYNEX.TEST
+  * Automatic server IP detection
+  * Automatic gateway detection for DNS forwarding
+  * Random admin password generation (24 characters)
+  * cgroup host mount for container stability
+  * Installation progress monitoring with timeout control
+  * Service verification via ipactl status
+  * Automatic DNS forwarder configuration
+  * Credentials file with client join instructions
+  * Uninstall with optional data preservation
+  * Docker dependency (not removed on uninstall)
+
+ -- Synex Team <root@synex.ar>  Fri, 03 Apr 2026 22:00:00 -0300

@@ -1,0 +1,15 @@
+synex-serverhub-modules-prometheus (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * Prometheus 3.13.1 deployment via Docker with a 30-day TSDB
+  * Includes node_exporter (host), cAdvisor (containers),
+    blackbox_exporter (endpoint probing) and Alertmanager
+  * Exporters kept internal to the Docker network; only Prometheus
+    (9090) and Alertmanager (9093) are published
+  * Ready-to-use alert rules for host and container metrics
+  * Reinstall preserves metrics database, scrape config, alert rules
+    and Alertmanager receivers
+  * Uninstall preserves data unless REMOVE_DATA=yes; Docker untouched
+  * Info file with Grafana integration and alert notification setup
+
+ -- Synex Team <root@synex.ar>  Sat, 11 Jul 2026 20:00:00 -0300

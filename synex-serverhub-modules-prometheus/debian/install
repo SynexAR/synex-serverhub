@@ -1,0 +1,3 @@
+usr/share/serverhub/modules/prometheus/module.yaml usr/share/serverhub/modules/prometheus/
+usr/share/serverhub/modules/prometheus/install.sh usr/share/serverhub/modules/prometheus/
+usr/share/serverhub/modules/prometheus/uninstall.sh usr/share/serverhub/modules/prometheus/

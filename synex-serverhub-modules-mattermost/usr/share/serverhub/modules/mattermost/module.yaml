@@ -1,0 +1,50 @@
+name: "Mattermost"
+version: "11.8.2"
+description_en: "Self-hosted team messaging and collaboration platform, an open source alternative to Slack"
+description_es: "Plataforma de mensajería y colaboración de equipos auto-alojada, alternativa open source a Slack"
+
+category:
+  id: "collaboration"
+  name_en: "Collaboration & Productivity"
+  name_es: "Colaboración y Productividad"
+  description_en: "Team chat, messaging, video and collaboration tools"
+  description_es: "Chat de equipos, mensajería, video y herramientas de colaboración"
+
+install_script: "install.sh"
+uninstall_script: "uninstall.sh"
+
+requirements:
+  min_ram: "2GB"
+  min_disk: "5GB"
+  required_commands:
+    - "systemctl"
+    - "apt-get"
+    - "wget"
+    - "curl"
+  required_ports:
+    - "8065/tcp"
+
+dependencies:
+  system:
+    - "postgresql"
+    - "postgresql-contrib"
+
+firewall:
+  ports:
+    - "8065/tcp"
+
+services:
+  - name: "postgresql"
+    enabled: true
+    started: true
+
+access_info:
+  url: "http://localhost:8065"
+  database: "mattermost"
+  db_user: "mmuser"
+  db_password: "Check /root/.mattermost_credentials"
+  web_path: "/opt/mattermost"
+
+post_install_info:
+  credentials_file: "/root/.mattermost_credentials"
+  message: "Access Mattermost at http://YOUR_IP:8065 and create the first user (becomes System Admin). Database credentials saved to /root/.mattermost_credentials"

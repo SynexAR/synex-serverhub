@@ -1,0 +1,43 @@
+id: prometheus
+name: Prometheus
+version: "3.13.1"
+
+category:
+  id: "monitoring"
+  name_en: "Monitoring & Observability"
+  name_es: "Monitoreo y Observabilidad"
+  description_en: "Metrics, dashboards, alerting and observability tools"
+  description_es: "Métricas, tableros, alertas y herramientas de observabilidad"
+
+description_en: "Metrics collection and alerting toolkit with time-series database, container and host exporters, endpoint probing and alert routing"
+description_es: "Sistema de recolección de métricas y alertas con base de datos de series temporales, exporters de host y contenedores, sondeo de endpoints y ruteo de alertas"
+
+# Dependencies
+dependencies:
+  modules:
+    - docker
+  system:
+    - curl
+
+# Requirements
+requirements:
+  min_ram: "2GB"
+  min_disk: "10GB"
+  required_ports:
+    - "9090/tcp"
+    - "9093/tcp"
+
+# Firewall configuration
+firewall:
+  ports:
+    - "9090/tcp"
+    - "9093/tcp"
+
+# Installation scripts
+install_script: "install.sh"
+uninstall_script: "uninstall.sh"
+
+# Post-install information
+post_install_info:
+  credentials_file: "/root/.prometheus_credentials"
+  message: "Prometheus at http://YOUR_IP:9090 and Alertmanager at http://YOUR_IP:9093. Add it as a data source in Grafana. See credentials file for configuration details."

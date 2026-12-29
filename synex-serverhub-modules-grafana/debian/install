@@ -1,0 +1,4 @@
+usr/share/serverhub/modules/grafana/module.yaml usr/share/serverhub/modules/grafana/
+usr/share/serverhub/modules/grafana/pre-install.sh usr/share/serverhub/modules/grafana/
+usr/share/serverhub/modules/grafana/install.sh usr/share/serverhub/modules/grafana/
+usr/share/serverhub/modules/grafana/uninstall.sh usr/share/serverhub/modules/grafana/

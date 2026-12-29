@@ -1,0 +1,21 @@
+Source: synex-serverhub-modules-keycloak
+Section: admin
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://synex.ar
+
+Package: synex-serverhub-modules-keycloak
+Architecture: all
+Depends: ${misc:Depends},
+         synex-serverhub-core (>= 1.0.0)
+Description: Keycloak module for ServerHub
+ This module provides automated installation and configuration
+ of Keycloak - an open source identity and access management
+ solution with SSO, OAuth2, OIDC and SAML support.
+ .
+ Deploys Keycloak with a containerized PostgreSQL backend via Docker,
+ accessible over HTTP for initial configuration. Enables centralized
+ authentication and single sign-on across applications, and can
+ federate users from an existing directory such as FreeIPA.

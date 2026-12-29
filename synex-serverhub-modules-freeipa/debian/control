@@ -1,0 +1,21 @@
+Source: synex-serverhub-modules-freeipa
+Section: admin
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://synex.ar
+
+Package: synex-serverhub-modules-freeipa
+Architecture: all
+Depends: ${misc:Depends},
+         synex-serverhub-core (>= 1.0.0),
+         synex-serverhub-modules-docker
+Description: FreeIPA module for ServerHub
+ This module provides automated installation and configuration
+ of FreeIPA Server - a centralized identity management platform
+ with Kerberos, LDAP, DNS and certificate authority.
+ .
+ Includes Docker-based deployment using AlmaLinux 10 image,
+ automatic admin password generation, DNS forwarder configuration,
+ and complete client join instructions.

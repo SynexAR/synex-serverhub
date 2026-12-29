@@ -1,0 +1,23 @@
+synex-serverhub-modules-lamp (1.1.0) stable; urgency=medium
+
+  * Uninstall: remove (not purge) MariaDB to preserve /var/lib/mysql
+  * Preserve databases and web content unless REMOVE_DATA=yes
+  * Purge MariaDB data only on REMOVE_DATA=yes; clear /var/www contents
+    preserving the /var/www path
+  * Install: detect previous installation and reuse existing database
+    and root password instead of regenerating
+  * Install: sanitize generated DB password (strip /+= characters)
+  * Install: detect active PHP version instead of hardcoding 8.2
+  * Fix: use mariadb service name instead of mysql
+
+ -- Synex Team <root@synex.ar>  Wed, 08 Jul 2026 20:50:00 -0300
+
+synex-serverhub-modules-lamp (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * LAMP stack automated installation
+  * MySQL secure configuration
+  * Apache virtual host setup
+  * PHP optimization
+
+ -- Synex Team <root@synex.ar>  Sun, 05 Oct 2025 00:30:00 -0300

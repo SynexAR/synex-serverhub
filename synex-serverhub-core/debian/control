@@ -1,0 +1,24 @@
+Source: synex-serverhub-core
+Section: admin
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://synex.ar
+Vcs-Git: https://github.com/synexar/serverhub.git
+
+Package: synex-serverhub-core
+Architecture: all
+Depends: ${misc:Depends},
+         python3 (>= 3.9),
+         python3-dialog,
+         python3-yaml,
+         apt,
+         sudo
+Recommends: ufw
+Description: Synex ServerHub - Modular server application installer
+ ServerHub is a modular installation framework for server applications.
+ It provides a simple dialog-based interface for installing and managing
+ various server applications and services.
+ .
+ This package contains the core application and framework.

@@ -1,0 +1,19 @@
+Source: synex-serverhub-modules-zabbix
+Section: admin
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://synex.ar
+
+Package: synex-serverhub-modules-zabbix
+Architecture: all
+Depends: ${misc:Depends},
+         synex-serverhub-core (>= 1.0.0)
+Description: Zabbix 7.0 monitoring module for ServerHub
+ This module provides automated installation and configuration
+ of Zabbix 7.0 - an enterprise-class monitoring solution for
+ networks and applications.
+ .
+ Includes Zabbix Server, Zabbix Agent, web frontend with Nginx,
+ and PostgreSQL database backend.

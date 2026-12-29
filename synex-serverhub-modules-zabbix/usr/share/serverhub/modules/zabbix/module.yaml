@@ -1,0 +1,63 @@
+name: "Zabbix 7.0"
+version: "7.0"
+description_en: "Enterprise-class monitoring solution for networks and applications"
+description_es: "Solución de monitoreo empresarial para redes y aplicaciones"
+
+category:
+  id: "monitoring"
+  name_en: "Monitoring & Observability"
+  name_es: "Monitoreo y Observabilidad"
+  description_en: "System monitoring, metrics collection and alerting tools"
+  description_es: "Monitoreo de sistemas, recolección de métricas y herramientas de alertas"
+
+install_script: "install.sh"
+uninstall_script: "uninstall.sh"
+
+requirements:
+  min_ram: "2GB"
+  min_disk: "10GB"
+  required_commands:
+    - "systemctl"
+    - "apt-get"
+  required_ports:
+    - "8080/tcp"
+    - "10050/tcp"
+    - "10051/tcp"
+
+dependencies:
+  system:
+    - "wget"
+    - "zabbix-server-pgsql"
+    - "zabbix-frontend-php"
+    - "php8.4-pgsql"
+    - "zabbix-nginx-conf"
+    - "zabbix-sql-scripts"
+    - "zabbix-agent"
+    - "postgresql-17"
+
+firewall:
+  ports:
+    - "8080/tcp"
+    - "10050/tcp"
+    - "10051/tcp"
+
+services:
+  - name: "zabbix-server"
+    enabled: true
+    started: true
+  - name: "zabbix-agent"
+    enabled: true
+    started: true
+  - name: "nginx"
+    enabled: true
+    started: true
+  - name: "php8.4-fpm"
+    enabled: true
+    started: true
+  - name: "postgresql"
+    enabled: true
+    started: true
+
+post_install_info:
+  credentials_file: "/root/.zabbix_credentials"
+  message: "Access Zabbix web installer at http://SERVER_IP:8080 to complete setup. Default credentials: Admin/zabbix (change after first login)"

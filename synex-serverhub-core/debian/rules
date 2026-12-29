@@ -1,0 +1,26 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_install:
+	# Install files manually
+	install -D -m 0755 usr/bin/serverhub $(CURDIR)/debian/synex-serverhub-core/usr/bin/serverhub
+
+	# Install core application
+	mkdir -p $(CURDIR)/debian/synex-serverhub-core/usr/share/serverhub/core/lib
+	cp usr/share/serverhub/core/__init__.py $(CURDIR)/debian/synex-serverhub-core/usr/share/serverhub/core/
+	cp usr/share/serverhub/core/serverhub.py $(CURDIR)/debian/synex-serverhub-core/usr/share/serverhub/core/
+	cp usr/share/serverhub/core/lib/*.py $(CURDIR)/debian/synex-serverhub-core/usr/share/serverhub/core/lib/
+
+	# Install i18n files
+	mkdir -p $(CURDIR)/debian/synex-serverhub-core/usr/share/serverhub/i18n
+	cp usr/share/serverhub/i18n/*.yaml $(CURDIR)/debian/synex-serverhub-core/usr/share/serverhub/i18n/
+
+	# Install configuration
+	mkdir -p $(CURDIR)/debian/synex-serverhub-core/etc/serverhub
+	cp etc/serverhub/serverhub.conf $(CURDIR)/debian/synex-serverhub-core/etc/serverhub/
+
+override_dh_fixperms:
+	dh_fixperms
+	chmod 0755 $(CURDIR)/debian/synex-serverhub-core/usr/bin/serverhub

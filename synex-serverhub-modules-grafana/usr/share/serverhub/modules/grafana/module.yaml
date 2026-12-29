@@ -1,0 +1,43 @@
+name: "Grafana"
+version: "latest"
+description_en: "Analytics and visualization platform for metrics, with dashboards connecting to Prometheus, Zabbix, databases and more"
+description_es: "Plataforma de análisis y visualización de métricas, con tableros que conectan a Prometheus, Zabbix, bases de datos y más"
+
+category:
+  id: "monitoring"
+  name_en: "Monitoring & Observability"
+  name_es: "Monitoreo y Observabilidad"
+  description_en: "Metrics, dashboards, visualization and alerting tools"
+  description_es: "Métricas, tableros, visualización y herramientas de alertas"
+
+install_script: "install.sh"
+uninstall_script: "uninstall.sh"
+
+requirements:
+  min_ram: "1GB"
+  min_disk: "2GB"
+  required_commands:
+    - "systemctl"
+    - "apt-get"
+    - "wget"
+  required_ports:
+    - "3000/tcp"
+
+dependencies:
+  system:
+    - "wget"
+    - "apt-transport-https"
+    - "grafana"
+
+firewall:
+  ports:
+    - "3000/tcp"
+
+services:
+  - name: "grafana-server"
+    enabled: true
+    started: true
+
+post_install_info:
+  credentials_file: "/root/.grafana_credentials"
+  message: "Access Grafana at http://YOUR_IP:3000 - Default login: admin (see credentials file). Change the password on first login."

@@ -1,0 +1,41 @@
+id: keycloak
+name: Keycloak
+version: "26.7.0"
+
+category:
+  id: identity
+  name_en: Identity & Access Management
+  name_es: Identidad y Control de Acceso
+  description_en: Directory services, authentication and centralized access management
+  description_es: Servicios de directorio, autenticación y gestión centralizada de acceso
+
+description_en: "Identity and access management with SSO, OAuth2, OIDC and SAML for centralized authentication across applications"
+description_es: "Gestión de identidad y acceso con SSO, OAuth2, OIDC y SAML para autenticación centralizada entre aplicaciones"
+
+# Dependencies
+dependencies:
+  modules:
+    - docker
+  system:
+    - curl
+
+# Requirements
+requirements:
+  min_ram: "2GB"
+  min_disk: "5GB"
+  required_ports:
+    - "8080/tcp"
+
+# Firewall configuration
+firewall:
+  ports:
+    - "8080/tcp"
+
+# Installation scripts
+install_script: "install.sh"
+uninstall_script: "uninstall.sh"
+
+# Post-install information
+post_install_info:
+  credentials_file: "/root/.keycloak_credentials"
+  message: "Access Keycloak Admin Console at http://YOUR_IP:8080\n\nInitial startup takes about a minute. Admin credentials saved to /root/.keycloak_credentials"

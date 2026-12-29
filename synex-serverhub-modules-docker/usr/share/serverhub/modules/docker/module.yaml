@@ -1,0 +1,47 @@
+name: "Docker CE"
+version: "latest"
+description_en: "Container platform for building, shipping and running applications"
+description_es: "Plataforma de contenedores para construir, distribuir y ejecutar aplicaciones"
+
+category:
+  id: "infrastructure"
+  name_en: "Infrastructure & Virtualization"
+  name_es: "Infraestructura y Virtualización"
+  description_en: "Containerization, virtualization and infrastructure tools"
+  description_es: "Contenedores, virtualización y herramientas de infraestructura"
+
+install_script: "install.sh"
+uninstall_script: "uninstall.sh"
+
+requirements:
+  min_ram: "2GB"
+  min_disk: "10GB"
+  required_commands:
+    - "systemctl"
+    - "apt-get"
+  required_ports:
+    - "2375/tcp"
+    - "2376/tcp"
+
+dependencies:
+  system:
+    - "ca-certificates"
+    - "curl"
+    - "docker-ce"
+    - "docker-ce-cli"
+    - "containerd.io"
+    - "docker-buildx-plugin"
+    - "docker-compose-plugin"
+
+firewall:
+  ports:
+    - "2375/tcp"
+    - "2376/tcp"
+
+services:
+  - name: "docker"
+    enabled: true
+    started: true
+
+post_install_info:
+  message: "Docker CE installed successfully. Use 'docker --version' to verify."

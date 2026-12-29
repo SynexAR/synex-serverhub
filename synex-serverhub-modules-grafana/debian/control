@@ -1,0 +1,21 @@
+Source: synex-serverhub-modules-grafana
+Section: admin
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://synex.ar
+
+Package: synex-serverhub-modules-grafana
+Architecture: all
+Depends: ${misc:Depends},
+         synex-serverhub-core (>= 1.0.0)
+Description: Grafana module for ServerHub
+ This module provides automated installation and configuration
+ of Grafana - an open source analytics and visualization platform
+ for metrics, logs and monitoring data.
+ .
+ Installs Grafana OSS from the official APT repository with a systemd
+ service and SQLite backend. Grafana connects to multiple data sources
+ such as Prometheus, Zabbix and databases, providing dashboards and
+ alerting. The web interface runs on port 3000.

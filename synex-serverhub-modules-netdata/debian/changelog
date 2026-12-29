@@ -1,0 +1,21 @@
+synex-serverhub-modules-netdata (1.0.1) stable; urgency=medium
+
+  * Update module.yaml version
+
+ -- Synex Team <root@synex.ar>  Fri, 10 Jul 2026 20:30:00 -0300
+
+synex-serverhub-modules-netdata (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * Netdata agent installation from official APT repository
+  * Repository pinned to Debian trixie (Deb822 format)
+  * Real-time monitoring: CPU, RAM, disk, network (per-second)
+  * Hardware sensors and temperature monitoring
+  * systemd services and journal log monitoring
+  * Network topology viewer
+  * Docker container auto-detection
+  * Local dashboard on port 19999 (no cloud account required)
+  * Explicit plugin dependencies for full install without recommends
+  * Uninstall with optional data preservation
+
+ -- Synex Team <root@synex.ar>  Tue, 07 Jul 2026 19:30:00 -0300

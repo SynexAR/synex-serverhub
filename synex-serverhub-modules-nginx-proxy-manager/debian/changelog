@@ -1,0 +1,11 @@
+synex-serverhub-modules-nginx-proxy-manager (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * Nginx Proxy Manager automated installation
+  * Docker-based deployment with SQLite backend
+  * Web-based GUI for reverse proxy management
+  * Automatic SSL certificate generation (Let's Encrypt)
+  * Ports 80, 81, 443 configured
+  * Default admin credentials provided
+
+ -- Synex Team <root@synex.ar>  Thu, 09 Oct 2025 01:30:00 -0300

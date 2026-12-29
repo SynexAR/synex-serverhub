@@ -1,0 +1,19 @@
+#!/bin/bash
+set -e
+
+case "$1" in
+    purge)
+        # Remove configuration and data on purge
+        rm -rf /etc/serverhub
+        rm -rf /var/lib/serverhub
+        rm -rf /var/log/serverhub
+        ;;
+
+    remove)
+        # Keep configuration and data on remove
+        ;;
+esac
+
+
+
+exit 0

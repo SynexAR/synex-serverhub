@@ -1,0 +1,43 @@
+synex-serverhub-modules-glpi (1.0.4) stable; urgency=medium
+
+  * Uninstall: purge MariaDB (not just remove) on REMOVE_DATA=yes to
+    avoid an inconsistent dpkg state that broke reinstallation
+
+ -- Synex Team <root@synex.ar>  Thu, 09 Jul 2026 17:45:00 -0300
+
+synex-serverhub-modules-glpi (1.0.3) stable; urgency=medium
+
+  * Uninstall: always remove GLPI application code (/var/www/synex/glpi)
+  * Preserve user data (files, config) and database unless REMOVE_DATA=yes
+  * Clarify preserved data paths in uninstall output
+  * Install: reuse preserved data and database on reinstall instead of failing
+  * Install: sanitize generated DB password (strip /+= characters)
+
+ -- Synex Team <root@synex.ar>  Wed, 08 Jul 2026 02:10:00 -0300
+
+synex-serverhub-modules-glpi (1.0.2) stable; urgency=medium
+
+  * Update GLPI to 11.0.8
+
+ -- Synex Team <root@synex.ar>  Tue, 07 Jul 2026 21:30:00 -0300
+
+synex-serverhub-modules-glpi (1.0.1) stable; urgency=medium
+
+  * Drop PHP Sury repository setup (pre-install.sh removed)
+  * PHP 8.4 stack is available from Debian 13 base repos
+  * Remove php-imap dependency (not available in Debian 13;
+    GLPI 11 uses Laminas Mail for mail collectors instead)
+  * Clean Sury and php-imap references from uninstall script
+
+ -- Synex Team <root@synex.ar>  Tue, 07 Jul 2026 10:00:00 -0300
+
+synex-serverhub-modules-glpi (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * GLPI 11.0.0 automated installation
+  * MariaDB database setup
+  * Apache VirtualHost configuration
+  * PHP Sury repository integration
+  * Secure credentials generation
+
+ -- Synex Team <root@synex.ar>  Mon, 06 Oct 2025 00:30:00 -0300

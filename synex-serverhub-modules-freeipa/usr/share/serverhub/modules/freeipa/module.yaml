@@ -1,0 +1,61 @@
+id: freeipa
+name: FreeIPA
+version: "almalinux-10"
+
+category:
+  id: identity
+  name_en: Identity & Access Management
+  name_es: Identidad y Control de Acceso
+  description_en: Directory services, authentication and centralized access management
+  description_es: Servicios de directorio, autenticación y gestión centralizada de acceso
+
+description_en: "Identity management server with Kerberos, LDAP, DNS and certificate authority for centralized authentication"
+description_es: "Servidor de gestión de identidad con Kerberos, LDAP, DNS y autoridad certificante para autenticación centralizada"
+
+# Dependencies
+dependencies:
+  modules:
+    - docker
+  system:
+    - curl
+
+# Requirements
+requirements:
+  min_ram: "2GB"
+  min_disk: "4GB"
+  required_ports:
+    - "53/tcp"
+    - "53/udp"
+    - "80/tcp"
+    - "443/tcp"
+    - "389/tcp"
+    - "636/tcp"
+    - "88/udp"
+    - "88/tcp"
+    - "464/udp"
+    - "464/tcp"
+    - "123/udp"
+
+# Firewall configuration
+firewall:
+  ports:
+    - "53/tcp"
+    - "53/udp"
+    - "80/tcp"
+    - "443/tcp"
+    - "389/tcp"
+    - "636/tcp"
+    - "88/udp"
+    - "88/tcp"
+    - "464/udp"
+    - "464/tcp"
+    - "123/udp"
+
+# Installation scripts
+install_script: "install.sh"
+uninstall_script: "uninstall.sh"
+
+# Post-install information
+post_install_info:
+  credentials_file: "/root/.freeipa_credentials"
+  message: "Access FreeIPA Web UI at https://YOUR_IP\n\nInitial setup takes several minutes. Check logs with: docker logs -f freeipa"

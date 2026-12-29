@@ -1,0 +1,21 @@
+synex-serverhub-modules-odoo (1.1.0) stable; urgency=medium
+
+  * Update Odoo to 19.0
+  * Install: detect existing configuration and preserve master
+    password and credentials on reinstall
+  * Add firewall section and fix port declarations (protocol format)
+
+ -- Synex Team <root@synex.ar>  Thu, 09 Jul 2026 18:40:00 -0300
+
+synex-serverhub-modules-odoo (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * Odoo 18.0 automated installation
+  * Docker-based deployment with PostgreSQL 17
+  * Web interface on ports 8069 and 8072
+  * Nginx and Certbot included for manual proxy setup
+  * Secure admin password generation
+  * Custom addons support
+  * Database management interface
+
+ -- Synex Team <root@synex.ar>  Mon, 13 Oct 2025 02:00:00 -0300

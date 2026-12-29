@@ -1,0 +1,18 @@
+Source: synex-serverhub-modules-glpi
+Section: web
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://synex.ar
+
+Package: synex-serverhub-modules-glpi
+Architecture: all
+Depends: ${misc:Depends},
+         synex-serverhub-core (>= 1.0.0)
+Description: GLPI 11.0 module for ServerHub
+ This module provides automated installation and configuration
+ of GLPI 11.0 (IT Asset Management and ITIL Service Desk).
+ .
+ Includes Apache web server, MariaDB database, PHP with required
+ extensions, and complete GLPI setup with security best practices.

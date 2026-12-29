@@ -1,0 +1,19 @@
+Source: synex-serverhub-modules-nginx-proxy-manager
+Section: admin
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://synex.ar
+
+Package: synex-serverhub-modules-nginx-proxy-manager
+Architecture: all
+Depends: ${misc:Depends},
+         synex-serverhub-core (>= 1.0.0)
+Description: Nginx Proxy Manager module for ServerHub
+ This module provides automated installation and configuration
+ of Nginx Proxy Manager - a web-based GUI for managing Nginx
+ reverse proxy with automatic SSL certificates.
+ .
+ Includes Docker-based deployment, SQLite backend, and
+ Let's Encrypt integration for automatic SSL certificates.

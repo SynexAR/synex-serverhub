@@ -1,0 +1,24 @@
+Source: synex-serverhub-modules-odoo
+Section: admin
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://synex.ar
+
+Package: synex-serverhub-modules-odoo
+Architecture: all
+Depends: ${misc:Depends},
+         synex-serverhub-core (>= 1.0.0)
+Recommends: synex-serverhub-modules-docker,
+            curl,
+            nginx,
+            certbot,
+            python3-certbot-nginx
+Description: Odoo 18.0 ERP module for ServerHub
+ This module provides automated installation and configuration
+ of Odoo 18.0 - a comprehensive business management suite with
+ ERP, CRM, eCommerce, accounting, inventory, and more.
+ .
+ Includes Docker-based deployment with PostgreSQL 17 backend,
+ Nginx and Certbot for optional reverse proxy configuration.

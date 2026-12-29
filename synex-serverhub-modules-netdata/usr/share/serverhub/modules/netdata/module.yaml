@@ -1,0 +1,48 @@
+name: "Netdata"
+version: "latest"
+description_en: "Real-time performance monitoring with per-second metrics, ML anomaly detection and 850+ integrations"
+description_es: "Monitoreo de rendimiento en tiempo real con métricas por segundo, detección de anomalías por ML y más de 850 integraciones"
+
+category:
+  id: "monitoring"
+  name_en: "Monitoring & Observability"
+  name_es: "Monitoreo y Observabilidad"
+  description_en: "Metrics, dashboards, alerting and observability tools"
+  description_es: "Métricas, tableros, alertas y herramientas de observabilidad"
+
+install_script: "install.sh"
+uninstall_script: "uninstall.sh"
+
+requirements:
+  min_ram: "1GB"
+  min_disk: "1GB"
+  required_commands:
+    - "systemctl"
+    - "apt-get"
+    - "curl"
+  required_ports:
+    - "19999/tcp"
+
+dependencies:
+  system:
+    - "netdata"
+    - "netdata-plugin-systemd-units"
+    - "netdata-plugin-systemd-journal"
+    - "netdata-plugin-network-viewer"
+    - "netdata-plugin-scripts"
+
+firewall:
+  ports:
+    - "19999/tcp"
+
+services:
+  - name: "netdata"
+    enabled: true
+    started: true
+
+access_info:
+  url: "http://localhost:19999"
+  web_path: "/var/lib/netdata"
+
+post_install_info:
+  message: "Netdata dashboard is available at http://YOUR_IP:19999 (local, no login required)"

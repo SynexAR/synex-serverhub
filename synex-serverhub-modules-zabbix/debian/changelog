@@ -1,0 +1,25 @@
+synex-serverhub-modules-zabbix (1.1.0) stable; urgency=medium
+
+  * Install: sanitize generated DB password (strip /+= characters)
+  * Install: detect existing configuration and preserve database,
+    schema and credentials on reinstall instead of recreating
+  * Install: generate en_US locale before starting services to avoid
+    Zabbix frontend locale warning
+  * Uninstall: remove (not purge) Zabbix packages and PostgreSQL on
+    REMOVE_DATA=no to preserve config and database; purge on yes
+  * Uninstall: stop removing /etc/php and nginx config unconditionally
+
+ -- Synex Team <root@synex.ar>  Thu, 09 Jul 2026 19:15:00 -0300
+
+synex-serverhub-modules-zabbix (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * Zabbix 7.0 automated installation
+  * Official Zabbix repository configured
+  * PostgreSQL 17 database backend
+  * Nginx web server on port 8080
+  * Zabbix Server and Agent configured
+  * Secure database password generation
+  * Web setup wizard ready
+
+ -- Synex Team <root@synex.ar>  Tue, 07 Oct 2025 20:00:00 -0300

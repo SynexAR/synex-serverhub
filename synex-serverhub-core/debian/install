@@ -1,0 +1,4 @@
+usr/bin/serverhub usr/bin/
+usr/share/serverhub/core/* usr/share/serverhub/core/
+usr/share/serverhub/i18n/* usr/share/serverhub/i18n/
+etc/serverhub/serverhub.conf etc/serverhub/

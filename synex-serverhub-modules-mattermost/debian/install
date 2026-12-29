@@ -1,0 +1,3 @@
+usr/share/serverhub/modules/mattermost/module.yaml usr/share/serverhub/modules/mattermost/
+usr/share/serverhub/modules/mattermost/install.sh usr/share/serverhub/modules/mattermost/
+usr/share/serverhub/modules/mattermost/uninstall.sh usr/share/serverhub/modules/mattermost/

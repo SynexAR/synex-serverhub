@@ -1,0 +1,35 @@
+#!/bin/bash
+set -e
+
+case "$1" in
+    configure)
+        # Create directories if they don't exist
+        mkdir -p /var/lib/serverhub
+        mkdir -p /var/log/serverhub/installations
+        mkdir -p /var/log/serverhub/errors
+        mkdir -p /usr/share/serverhub/modules
+
+        # Set permissions
+        chmod 755 /var/lib/serverhub
+        chmod 755 /usr/share/serverhub/modules
+
+        # Log directories restricted to root only (logs may contain
+        # credentials printed by module install scripts)
+        chmod 700 /var/log/serverhub
+        chmod 700 /var/log/serverhub/installations
+        chmod 700 /var/log/serverhub/errors
+
+        # Create empty installed.json if it doesn't exist
+        if [ ! -f /var/lib/serverhub/installed.json ]; then
+            echo '{}' > /var/lib/serverhub/installed.json
+            chmod 644 /var/lib/serverhub/installed.json
+        fi
+
+        echo "Synex ServerHub Core installed successfully"
+        echo "Run 'sudo serverhub' to start the application"
+        ;;
+esac
+
+
+
+exit 0

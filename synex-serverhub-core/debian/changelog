@@ -1,0 +1,73 @@
+synex-serverhub-core (1.4.2) stable; urgency=medium
+
+  * Fix crash when selecting an already-installed module
+    (I18n.get() called with an extra positional argument)
+  * Offer reinstall (preserving data) instead of blocking when a
+    module is already installed
+  * Add missing i18n keys: errors.title, common.confirm,
+    install.reinstall_title, install.reinstall_message
+
+ -- Synex Team <root@synex.ar>  Wed, 08 Jul 2026 23:00:00 -0300
+
+synex-serverhub-core (1.4.1) stable; urgency=medium
+
+  * Firewall: remove iptables fallback from install and uninstall
+  * Only ufw is used when present; on nftables-based systems ports
+    are left for the user to manage (avoids stray iptables-nft rules
+    not tracked by the system firewall tool)
+
+ -- Synex Team <root@synex.ar>  Tue, 07 Jul 2026 18:30:00 -0300
+
+synex-serverhub-core (1.4.0) stable; urgency=medium
+
+  * TUI: show live command output inside a dialog box during
+    installation and uninstallation (apt, pre-install, install
+    and uninstall scripts), replacing the old progress gauge
+  * Installer and Uninstaller now receive a UI reference to stream
+    output; CLI mode keeps its original non-interactive behavior
+  * Preserve change tracking in TUI by teeing script output to a
+    temporary file (pipefail keeps script exit codes for error
+    detection)
+  * Security: restrict log directories to 0700 and log files to
+    0600, since install script output may contain credentials
+  * Apply 0600 to main, installation and error log files
+
+ -- Synex Team <root@synex.ar>  Tue, 07 Jul 2026 00:30:00 -0300
+
+synex-serverhub-core (1.3.0) stable; urgency=medium
+
+  * Add command-line interface with full argument support
+
+ -- Synex Team <root@synex.ar>  Mon, 17 Nov 2025 03:00:00 -0300
+
+synex-serverhub-core (1.2.0) stable; urgency=medium
+
+  * Improved UI
+  * Module dependencies check on installation.
+
+ -- Synex Team <root@synex.ar>  Mon, 06 Oct 2025 03:00:00 -0300
+
+synex-serverhub-core (1.1.0) stable; urgency=medium
+
+  * Added pre-installation script support
+  * Modules can now execute pre-install.sh before package installation
+  * Useful for adding external repositories (e.g., PHP Sury)
+  * Updated installer.py with pre-install hook
+  * Added post_install_info support in module.yaml
+  * Show credentials file location in installation success message
+  * Fixed translation for common.yes_btn and common.no_btn
+  * Improved uninstallation progress reporting
+  * Enhanced installation success dialog with module-specific info
+
+ -- Synex Team <root@synex.ar>  Mon, 06 Oct 2025 03:00:00 -0300
+
+synex-serverhub-core (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * Core application framework
+  * i18n support (English/Spanish)
+  * System validation (CRITICAL/WARNING levels)
+  * Installation and uninstallation engines
+  * Logging and tracking system
+
+ -- Synex Team <root@synex.ar>  Sun, 05 Oct 2025 00:30:00 -0300

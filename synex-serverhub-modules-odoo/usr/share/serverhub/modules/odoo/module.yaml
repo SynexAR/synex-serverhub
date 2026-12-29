@@ -1,0 +1,43 @@
+id: odoo
+name: Odoo
+version: "19.0"
+
+category:
+  id: business
+  name_en: Business Applications
+  name_es: Aplicaciones Empresariales
+  description_en: ERP, CRM and business management solutions
+  description_es: ERP, CRM y soluciones de gestión empresarial
+
+description_en: "Complete business management suite with ERP, CRM, eCommerce, accounting, inventory, and more"
+description_es: "Suite completa de gestión empresarial con ERP, CRM, eCommerce, contabilidad, inventario y más"
+
+# Dependencies
+dependencies:
+  modules:
+    - docker
+  system:
+    - curl
+
+# Requirements
+requirements:
+  min_ram: "2GB"
+  min_disk: "10GB"
+  required_ports:
+    - "8069/tcp"
+    - "8072/tcp"
+
+# Firewall configuration
+firewall:
+  ports:
+    - "8069/tcp"
+    - "8072/tcp"
+
+# Installation scripts
+install_script: "install.sh"
+uninstall_script: "uninstall.sh"
+
+# Post-install information
+post_install_info:
+  credentials_file: "/root/.odoo_credentials"
+  message: "Access Odoo at http://YOUR_IP:8069\n\nCreate your first database through the web interface"

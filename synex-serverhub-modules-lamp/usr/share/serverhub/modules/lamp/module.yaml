@@ -1,0 +1,66 @@
+# LAMP Stack Module
+name: "LAMP Stack"
+version: "1.0.0"
+description_en: "Complete LAMP stack (Linux, Apache, MySQL, PHP)"
+description_es: "Stack LAMP completo (Linux, Apache, MySQL, PHP)"
+
+category:
+  id: "webserver"
+  name_en: "Web Servers"
+  name_es: "Servidores Web"
+  description_en: "Web server platforms and frameworks"
+  description_es: "Plataformas y frameworks de servidores web"
+
+# Scripts
+install_script: "install.sh"
+uninstall_script: "uninstall.sh"
+
+# System requirements
+requirements:
+  min_ram: "1GB"
+  min_disk: "5GB"
+  min_disk_path: "/"
+  required_commands:
+    - "systemctl"
+    - "apt-get"
+  required_ports:
+    - "80/tcp"
+    - "443/tcp"
+    - "3306/tcp"
+
+# Dependencies
+dependencies:
+  system:
+    - "apache2"
+    - "mariadb-server"
+    - "php"
+    - "php-mysql"
+    - "php-cli"
+    - "php-curl"
+    - "php-gd"
+    - "php-mbstring"
+    - "php-xml"
+    - "php-zip"
+    - "libapache2-mod-php"
+
+# Firewall configuration
+firewall:
+  ports:
+    - "80/tcp"
+    - "443/tcp"
+
+# Services
+services:
+  - name: "apache2"
+    enabled: true
+    started: true
+  - name: "mysql"
+    enabled: true
+    started: true
+
+# Access information (shown after installation)
+access_info:
+  url: "http://localhost"
+  config_file: "/etc/apache2/sites-available/000-default.conf"
+  default_user: "root"
+  default_password: "Check /root/.mysql_password"

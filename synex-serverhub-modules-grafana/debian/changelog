@@ -1,0 +1,11 @@
+synex-serverhub-modules-grafana (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * Grafana OSS installation from the official APT repository (deb822)
+  * systemd service management
+  * Default admin login with first-login password change
+  * Reinstall preserves dashboards, datasources, users and database
+  * Uninstall removes the package preserving data unless REMOVE_DATA=yes
+  * Credentials file with data source setup and reverse proxy notes
+
+ -- Synex Team <root@synex.ar>  Fri, 10 Jul 2026 17:00:00 -0300

@@ -1,0 +1,3 @@
+usr/share/serverhub/modules/keycloak/module.yaml usr/share/serverhub/modules/keycloak/
+usr/share/serverhub/modules/keycloak/install.sh usr/share/serverhub/modules/keycloak/
+usr/share/serverhub/modules/keycloak/uninstall.sh usr/share/serverhub/modules/keycloak/

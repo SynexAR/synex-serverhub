@@ -1,0 +1,15 @@
+synex-serverhub-modules-mattermost (1.0.0) stable; urgency=medium
+
+  * Initial release
+  * Mattermost Team Edition 11.8.2 installation from official tarball
+  * SHA-256 download integrity verification
+  * PostgreSQL backend with random credentials
+  * Database password sanitized for valid connection string
+  * systemd service creation and management
+  * SiteURL auto-configured with detected server IP
+  * Credentials file with SMTP, registration and reverse proxy notes
+  * Reinstall preserves existing database and credentials
+  * Uninstall removes packages preserving the database unless
+    REMOVE_DATA=yes
+
+ -- Synex Team <root@synex.ar>  Thu, 09 Jul 2026 20:20:00 -0300

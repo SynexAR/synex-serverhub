@@ -1,0 +1,21 @@
+Source: synex-serverhub-modules-mattermost
+Section: admin
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://synex.ar
+
+Package: synex-serverhub-modules-mattermost
+Architecture: all
+Depends: ${misc:Depends},
+         synex-serverhub-core (>= 1.0.0)
+Description: Mattermost module for ServerHub
+ This module provides automated installation and configuration
+ of Mattermost - a self-hosted team messaging and collaboration
+ platform, an open source alternative to Slack.
+ .
+ Installs Mattermost Team Edition from the official release tarball
+ with a PostgreSQL backend, systemd service, SHA-256 download
+ verification and complete post-installation guidance. The web
+ interface runs on port 8065.

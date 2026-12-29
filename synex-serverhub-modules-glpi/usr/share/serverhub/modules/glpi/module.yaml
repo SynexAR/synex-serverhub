@@ -1,0 +1,78 @@
+name: "GLPI 11.0"
+version: "11.0.0"
+description_en: "IT Asset Management, ITIL Service Desk and CMDB"
+description_es: "Gestión de activos IT, Service Desk ITIL y CMDB"
+
+category:
+  id: "business"
+  name_en: "Business Applications"
+  name_es: "Aplicaciones Empresariales"
+  description_en: "ERP, CRM, helpdesk and business management tools"
+  description_es: "ERP, CRM, helpdesk y herramientas de gestión empresarial"
+
+install_script: "install.sh"
+uninstall_script: "uninstall.sh"
+
+requirements:
+  min_ram: "2GB"
+  min_disk: "10GB"
+  required_commands:
+    - "systemctl"
+    - "apt-get"
+  required_ports:
+    - "80/tcp"
+
+dependencies:
+  system:
+    - "apache2"
+    - "libapache2-mod-php"
+    - "mariadb-server"
+    - "xz-utils"
+    - "bzip2"
+    - "unzip"
+    - "curl"
+    - "git"
+    - "lsb-release"
+    - "gnupg2"
+    - "php"
+    - "php-soap"
+    - "php-cas"
+    - "php-apcu"
+    - "php-cli"
+    - "php-common"
+    - "php-curl"
+    - "php-gd"
+    - "php-ldap"
+    - "php-mysql"
+    - "php-xmlrpc"
+    - "php-xml"
+    - "php-mbstring"
+    - "php-bcmath"
+    - "php-intl"
+    - "php-zip"
+    - "php-redis"
+    - "php-bz2"
+
+firewall:
+  ports:
+    - "80/tcp"
+
+services:
+  - name: "apache2"
+    enabled: true
+    started: true
+  - name: "mariadb"
+    enabled: true
+    started: true
+
+access_info:
+  url: "http://localhost"
+  database: "glpi"
+  db_user: "glpi"
+  db_password: "Check /root/.glpi_credentials"
+  web_path: "/var/www/synex/glpi/public"
+
+post_install_info:
+  credentials_file: "/root/.glpi_credentials"
+  message: "Database credentials have been saved to /root/.glpi_credentials"
+

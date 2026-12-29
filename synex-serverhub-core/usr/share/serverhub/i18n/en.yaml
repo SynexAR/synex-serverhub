@@ -1,0 +1,87 @@
+# English translations
+app_title: "Synex ServerHub"
+
+main_menu:
+  title: "Main Menu"
+  install: "Install new module"
+  list: "List installed modules"
+  remove: "Uninstall module"
+  update: "Update modules"
+  settings: "Settings"
+  exit: "Exit"
+
+categories:
+  title: "Select a category"
+  no_modules: "No modules available in this category"
+
+modules:
+  title: "Select a module"
+  no_modules: "No modules available"
+  loading: "Loading modules..."
+
+install:
+  title: "Install Module"
+  confirm: "Install {module}?"
+  confirm_message: "This will install {module} and all its dependencies."
+  validating: "Validating system requirements..."
+  installing: "Installing {module}..."
+  progress: "Installing: {step}"
+  success: "{module} installed successfully!"
+  failed: "Installation failed"
+  error_log: "Error log saved to: {logfile}"
+  view_log: "View installation log"
+  reinstall_title: "Reinstall {module}?"
+  reinstall_message: "{module} is already installed.\n\nDo you want to reinstall it? Your data and configuration will be preserved."
+
+uninstall:
+  title: "Uninstall Module"
+  confirm: "Uninstall {module}?"
+  confirm_message: "This will remove {module} from your system."
+  keep_data: "Keep user data and configuration?"
+  uninstalling: "Uninstalling {module}..."
+  running_script: "Running uninstallation script"
+  progress: "Removing: {step}"
+  success: "{module} uninstalled successfully!"
+  failed: "Uninstallation failed"
+
+list_installed:
+  title: "Installed Modules"
+  no_modules: "No modules installed"
+  module_info: "{name} - Version {version} - Installed: {date}"
+
+validation:
+  title: "System Validation"
+  checking: "Checking system requirements..."
+  passed: "All checks passed"
+  failed: "Validation failed"
+  insufficient_ram: "Insufficient RAM. Required: {required}, Available: {available}"
+  insufficient_disk: "Insufficient disk space. Required: {required}, Available: {available}"
+  port_in_use: "Port {port} is already in use"
+  missing_command: "Required command not found: {command}"
+  conflicting_package: "Conflicting package installed: {package}"
+
+settings:
+  title: "Settings"
+  language: "Language"
+  log_level: "Log Level"
+  auto_update: "Auto-check for updates"
+  save: "Save Settings"
+  cancel: "Cancel"
+
+errors:
+  root_required: "This program must be run as root"
+  module_not_found: "Module not found: {module}"
+  invalid_module: "Invalid module configuration: {module}"
+  installation_failed: "Installation failed. Check log: {logfile}"
+  title: "Error"
+
+common:
+  yes_btn: "Yes"
+  no_btn: "No"
+  ok: "OK"
+  cancel: "Cancel"
+  back: "Back"
+  next: "Next"
+  finish: "Finish"
+  main_menu: "Main Menu"
+  confirm: "Confirm"
