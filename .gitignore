@@ -20,3 +20,10 @@ __pycache__/
 /synex-serverhub-modules-odoo/debian/synex-serverhub-modules-odoo/
 /synex-serverhub-modules-prometheus/debian/synex-serverhub-modules-prometheus/
 /synex-serverhub-modules-zabbix/debian/synex-serverhub-modules-zabbix/
+
+# Build artifacts in the repository root
+/*.deb
+/*.changes
+/*.buildinfo
+/*.dsc
+/*.tar.*
